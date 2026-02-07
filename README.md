@@ -40,7 +40,7 @@ This project demonstrates core voting functionalities like voter registration, c
 
 ## Project Structure
 
-onlineVotingSystem/
+```onlineVotingSystem/
 ├── src/
 │   ├── main/
 │   │   ├── java/
@@ -60,3 +60,4 @@ onlineVotingSystem/
 │   │       └── hibernate.cfg.xml
 ├── pom.xml
 └── README.md
+```
